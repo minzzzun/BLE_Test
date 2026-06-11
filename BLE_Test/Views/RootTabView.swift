@@ -16,6 +16,11 @@ struct RootTabView: View {
                     Label("상품", systemImage: "list.bullet.rectangle.fill")
                 }
 
+            NearbyView()
+                .tabItem {
+                    Label("근처", systemImage: "location.circle.fill")
+                }
+
             ScanView()
                 .tabItem {
                     Label("태그", systemImage: "antenna.radiowaves.left.and.right")
