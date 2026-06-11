@@ -11,7 +11,7 @@ import SwiftUI
 struct BLE_TestApp: App {
     var body: some Scene {
         WindowGroup {
-            ScanView()
+            RootTabView()
         }
     }
 }
